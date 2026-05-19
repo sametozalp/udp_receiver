@@ -1,0 +1,14 @@
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\bin\Debug\net10.0\UdpReceiver.exe
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\bin\Debug\net10.0\UdpReceiver.deps.json
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\bin\Debug\net10.0\UdpReceiver.runtimeconfig.json
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\bin\Debug\net10.0\UdpReceiver.dll
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\bin\Debug\net10.0\UdpReceiver.pdb
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.AssemblyInfoInputs.cache
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.AssemblyInfo.cs
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.csproj.CoreCompileInputs.cache
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.dll
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\refint\UdpReceiver.dll
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.pdb
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\UdpReceiver.genruntimeconfig.cache
+C:\Users\Samet\Desktop\UdpReceiver\UdpReceiver\obj\Debug\net10.0\ref\UdpReceiver.dll
